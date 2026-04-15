@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noh Sujeong Portfolio</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --text: #111827;
+        --sub: #6b7280;
+        --line: #e5e7eb;
+        --point: #2563eb;
+        --card: #f9fafb;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Noto Sans KR", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 0;
+      }
+
+      .logo {
+        font-weight: 700;
+        font-size: 18px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: var(--sub);
+        font-size: 14px;
+      }
+
+      .nav-links a:hover {
+        color: var(--text);
+      }
+
+      .hero {
+        padding: 88px 0 56px;
+      }
+
+      .eyebrow {
+        display: inline-block;
+        margin-bottom: 14px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: #eff6ff;
+        color: var(--point);
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(34px, 6vw, 56px);
+        line-height: 1.12;
+        letter-spacing: -0.03em;
+      }
+
+      .hero p {
+        max-width: 680px;
+        margin: 18px 0 0;
+        color: var(--sub);
+        font-size: 18px;
+      }
+
+      .hero-actions {
+        display: flex;
+        gap: 12px;
+        margin-top: 28px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 12px 18px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 14px;
+        border: 1px solid var(--line);
+      }
+
+      .btn.primary {
+        background: var(--text);
+        color: white;
+        border-color: var(--text);
+      }
+
+      .btn.secondary {
+        color: var(--text);
+        background: white;
+      }
+
+      section {
+        padding: 34px 0;
+      }
+
+      .section-title {
+        margin: 0 0 18px;
+        font-size: 22px;
+      }
+
+      .about-box,
+      .card,
+      .contact-box {
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 22px;
+        background: white;
+      }
+
+      .muted {
+        color: var(--sub);
+      }
+
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .skill {
+        padding: 10px 14px;
+        border-radius: 999px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        font-size: 14px;
+      }
+
+      .project-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .card h3 {
+        margin: 0 0 10px;
+        font-size: 18px;
+      }
+
+      .card p {
+        margin: 0 0 12px;
+        color: var(--sub);
+        font-size: 15px;
+      }
+
+      .tag-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 10px;
+      }
+
+      .tag {
+        font-size: 12px;
+        color: var(--point);
+        background: #eff6ff;
+        padding: 6px 10px;
+        border-radius: 999px;
+      }
+
+      .contact-list {
+        display: grid;
+        gap: 10px;
+      }
+
+      .contact-list a {
+        color: var(--text);
+        text-decoration: none;
+      }
+
+      footer {
+        padding: 36px 0 60px;
+        color: var(--sub);
+        font-size: 14px;
+      }
+
+      @media (max-width: 720px) {
+        .project-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .nav {
+          align-items: flex-start;
+          gap: 10px;
+          flex-direction: column;
+        }
+
+        .hero {
+          padding-top: 64px;
+        }
+
+        .hero p {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="logo">Noh Sujeong</div>
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <span class="eyebrow">ERP · SAP · Portfolio</span>
+        <h1>안녕하세요,<br />노수정입니다.</h1>
+        <p>
+          ERP 시스템에 대한 이해와 데이터 기반 문제 해결 역량을 갖춘
+          실무형 IT 인재입니다. 복잡한 내용을 깔끔하게 정리하고,
+          실제로 적용 가능한 방향을 고민합니다.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">프로젝트 보기</a>
+          <a class="btn secondary" href="mailto:sooo0520@naver.com">이메일 보내기</a>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2 class="section-title">About</h2>
+        <div class="about-box">
+          <p>
+            연암공과대학교 스마트소프트웨어학과에 재학 중이며,
+            ERP와 SAP를 중심으로 실무에 가까운 프로젝트 경험을 쌓고 있습니다.
+            개발 자체보다도 데이터를 이해하고, 시스템 흐름을 파악하며,
+            문제를 해결하는 과정에 강점을 가지고 있습니다.
+          </p>
+          <p class="muted">
+            관심 분야: ERP, SAP, 데이터 분석, 업무 효율화, 실무형 IT
+          </p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills">
+          <div class="skill">SAP ERP</div>
+          <div class="skill">ERPSIM</div>
+          <div class="skill">Java</div>
+          <div class="skill">Python</div>
+          <div class="skill">Android</div>
+          <div class="skill">Arduino</div>
+          <div class="skill">Git</div>
+          <div class="skill">GitHub</div>
+          <div class="skill">IntelliJ</div>
+          <div class="skill">Android Studio</div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="project-grid">
+          <article class="card">
+            <h3>SAP ERPSIM 경진대회</h3>
+            <p>
+              실시간 ERP 데이터를 바탕으로 가격과 마케팅 전략을 조정하며,
+              팀 단위 의사결정을 경험한 프로젝트입니다.
+            </p>
+            <div class="tag-list">
+              <span class="tag">SAP ERP</span>
+              <span class="tag">ERPSIM</span>
+              <span class="tag">Data Analysis</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Java 식단 추천 시스템</h3>
+            <p>
+              사용자 신체 데이터를 기반으로 권장 단백질 섭취량을 계산하고,
+              식품 및 재고 데이터를 관리하는 로직을 구현했습니다.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">HashMap</span>
+              <span class="tag">Logic</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Python & Arduino 스마트 알람</h3>
+            <p>
+              조도 센서 데이터를 시리얼 통신으로 받아 밝기 변화에 따라
+              LED와 부저를 자동 제어하는 시스템을 구현했습니다.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Arduino</span>
+              <span class="tag">pySerial</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Android UI 실습</h3>
+            <p>
+              Activity 전환, Intent 활용, 기본 UI 컴포넌트 구성을 통해
+              모바일 애플리케이션 구조를 익혔습니다.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Android</span>
+              <span class="tag">Java</span>
+              <span class="tag">XML</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-box">
+          <div class="contact-list">
+            <div><strong>Email</strong> · <a href="mailto:sooo0520@naver.com">sooo0520@naver.com</a></div>
+            <div><strong>GitHub</strong> · <a href="https://github.com/nohsjj" target="_blank" rel="noreferrer">github.com/nohsjj</a></div>
+            <div><strong>Education</strong> · 연암공과대학교 스마트소프트웨어학과 (2023.03 ~ 재학 중)</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container">
+      © 2026 Noh Sujeong. All rights reserved.
+    </footer>
+  </body>
+</html>
